@@ -15,4 +15,11 @@ ids表格仅含有id一个field
      197     
      198     
      199    
-     200     
+     200 
+    
+     select * from ids limit 10,1
+     输出：
+       id
+       ---
+       11
+     
