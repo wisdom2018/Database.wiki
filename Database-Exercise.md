@@ -34,7 +34,7 @@ ids表格仅含有id一个field
        13
 ## limit m,offset n      
 与limit m,n最大的区别是前后两个参数的位置颠倒了一下      
-       ```SELECT * FROM ids LIMIT 10,OFFSET 2                          
+     SELECT * FROM ids LIMIT 10,OFFSET 2                                  
        输出：                
        id             
        ---              
